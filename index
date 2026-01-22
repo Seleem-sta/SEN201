@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elegance Fashion Store</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto', sans-serif; }
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+        .hero-caption { background: rgba(0,0,0,0.5); padding: 2rem; border-radius: 10px; }
+        .product-card .card { transition: transform 0.3s; }
+        .product-card .card:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        footer { background: #1a1a1a; color: #fff; }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="#">Elegance</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Women</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Men</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Accessories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+                <form class="d-flex ms-lg-4">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel -->
+    <div id="heroCarousel" class="carousel slide mt-5" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://images.unsplash.com/photo-1617128734682-0c1a88d2cb80?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="New season fashion collection" loading="lazy">
+                <div class="carousel-caption hero-caption">
+                    <h1>New Season Arrivals</h1>
+                    <p>Discover the latest trends in fashion</p>
+                    <a href="#" class="btn btn-light btn-lg">Shop Now</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Street style outfits" loading="lazy">
+                <div class="carousel-caption hero-caption">
+                    <h1>Street Style Essentials</h1>
+                    <p>Elevate your everyday look</p>
+                    <a href="#" class="btn btn-light btn-lg">Explore</a>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&q=80" class="d-block w-100" alt="Summer sale dresses" loading="lazy">
+                <div class="carousel-caption hero-caption">
+                    <h1>Summer Sale Up to 50%</h1>
+                    <p>Don't miss out on exclusive deals</p>
+                    <a href="#" class="btn btn-light btn-lg">View Sale</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Featured Products -->
+    <section class="container my-5">
+        <h2 class="text-center mb-5">Featured Products</h2>
+        <div class="row g-4">
+            <div class="col-md-4 product-card">
+                <div class="card h-100 border-0 shadow">
+                    <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Floral Summer Dress" loading="lazy">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Floral Summer Dress</h5>
+                        <p class="text-muted">$89.99</p>
+                        <a href="#" class="btn btn-dark">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 product-card">
+                <div class="card h-100 border-0 shadow">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Classic Denim Jacket" loading="lazy">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Classic Denim Jacket</h5>
+                        <p class="text-muted">$129.99</p>
+                        <a href="#" class="btn btn-dark">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 product-card">
+                <div class="card h-100 border-0 shadow">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=600&q=80" class="card-img-top" alt="Premium Leather Sneakers" loading="lazy">
+                    <div class="card-body text-center">
+                        <h5 class="card-title">Premium Leather Sneakers</h5>
+                        <p class="text-muted">$149.99</p>
+                        <a href="#" class="btn btn-dark">Add to Cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Elegance Fashion Store</h5>
+                    <p>Your destination for modern, stylish clothing in Lagos and beyond.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white">About Us</a></li>
+                        <li><a href="#" class="text-white">Shipping Info</a></li>
+                        <li><a href="#" class="text-white">Returns</a></li>
+                        <li><a href="#" class="text-white">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>Email: info@elegancefashion.com<br>Phone: +234 123 456 7890<br>Lagos, Nigeria</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2026 Elegance Fashion Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS CDN (needed for carousel and mobile menu) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
